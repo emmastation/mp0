@@ -1,1 +1,25 @@
-/* Your CSS here. */
+html, body { height: 100%; margin: 0; }
+body {
+  background: #ffffff;                 
+  font-family: Arial, sans-serif;
+  display: flex; align-items: center;  
+  justify-content: center;             
+}
+.card {
+  width: 320px; padding: 24px;
+  background: #f2f6ff;                 
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.08);
+  text-align: center;                 
+}
+.avatar {
+  width: 150px; height: 150px;         
+  border-radius: 50%;
+
+}
+h1 { margin: 8px 0 6px; font-size: 22px; }
+p  { margin: 0 0 10px; line-height: 1.45; } 
+a  { color: #1a73e8; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+
+
